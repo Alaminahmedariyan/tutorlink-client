@@ -7,7 +7,7 @@ export default defineConfig([
   {
     files: ['**/*.{js,mjs,cjs,ts,mts,cts}'],
     plugins: { js },
-    extends: ['js/recommended', "plugin:@typescript-eslint/recommended", "prettier"],
+    extends: ['js/recommended'],
     languageOptions: { globals: globals.node },
     rules: {
       'no-unused-vars': 'error',
